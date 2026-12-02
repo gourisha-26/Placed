@@ -65,7 +65,7 @@ export function HeroCard() {
         </Link>
         <Link
           href="/job/swiggy"
-          className="rounded-[12px] px-[16px] py-[13px] text-[14px] font-semibold text-white"
+          className="rounded-[12px] border border-white/60 px-[18px] py-[12px] text-[14px] font-semibold text-white"
         >
           {NEXT_UP.secondary}
         </Link>
