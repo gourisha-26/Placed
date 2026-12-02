@@ -18,7 +18,13 @@ export default function CapturePage() {
   return (
     <div className="relative flex h-full flex-col overflow-hidden bg-offwhite">
       <StatusBar />
-      <HomeContent />
+      {/* Home stays underneath so the widget reads as "on top of your
+          app", but blurred and dimmed so the eye goes to the widget and
+          the banner explaining it */}
+      <div aria-hidden className="pointer-events-none flex min-h-0 flex-1 flex-col blur-[3px]">
+        <HomeContent />
+      </div>
+      <div className="absolute inset-0 z-20 bg-navy/25" />
 
       {/* the widget is running */}
       <div className="absolute inset-x-[20px] top-[62px] z-30 flex h-[42px] items-center gap-[10px] rounded-[14px] bg-white px-[15px] shadow-[0_6px_20px_rgba(17,24,43,0.10)]">
