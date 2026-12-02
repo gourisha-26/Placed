@@ -4,7 +4,6 @@ import Link from "next/link";
 import { HeroCard } from "@/components/app/HeroCard";
 import { JobCard } from "@/components/app/JobCard";
 import { PriorityLegend } from "@/components/app/Bits";
-import { CompleteProfileCard } from "@/components/app/CompleteProfileCard";
 import { ClashBanner } from "@/components/app/ClashBanner";
 import { StatTiles } from "@/components/app/StatTiles";
 import { STUDENT } from "@/lib/student";
@@ -39,11 +38,6 @@ export function HomeContent() {
     <p className="mt-[6px] text-[12.5px] text-grey">
       {counts.total} tracked · {needsAttention.length} need your attention
     </p>
-
-    {/* only rendered when the details step was skipped */}
-    <div className="mt-[14px] empty:mt-0">
-      <CompleteProfileCard />
-    </div>
 
     {/* buckets - counts come from the dataset, never hand-typed */}
     <div className="mt-[16px]">
