@@ -213,8 +213,9 @@ export const NEXT_UP = {
   countdown: "in 4h 20m",
   title: "Swiggy Assessment",
   meta: "2:00 - 3:00 PM  ·  60 min",
-  primary: "View Job",
-  secondary: "Open Assessment",
+  // the assessment is what happens next, so it gets the filled button
+  primary: "Open Assessment",
+  secondary: "View Job",
 };
 
 /* ------------------------------------------------------------------
