@@ -50,24 +50,24 @@ export function ClashBanner() {
   }
 
   return (
-    <div className="mt-[14px] rounded-[18px] border border-orangeline bg-orange-tint p-[15px]">
+    <div className="mt-[14px] rounded-[18px] border border-error/30 bg-error-tint p-[15px]">
       <div className="flex items-center gap-[9px]">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden>
           <path
             d="M12 4.5 21 20H3z"
-            stroke="#B35400"
+            stroke="#C0392B"
             strokeWidth="1.9"
             strokeLinejoin="round"
           />
-          <path d="M12 10v4.2" stroke="#B35400" strokeWidth="1.9" strokeLinecap="round" />
-          <circle cx="12" cy="17" r="1.05" fill="#B35400" />
+          <path d="M12 10v4.2" stroke="#C0392B" strokeWidth="1.9" strokeLinecap="round" />
+          <circle cx="12" cy="17" r="1.05" fill="#C0392B" />
         </svg>
-        <span className="text-[14.5px] font-bold text-orange-text">
+        <span className="text-[14.5px] font-bold text-error">
           Two things clash on {formatDay(clash.date)}
         </span>
       </div>
 
-      <p className="mt-[7px] text-[13px] leading-[18px] text-orange-text">
+      <p className="mt-[7px] text-[13px] leading-[18px] text-error">
         {eventCompany(clash.a, applications).company} interview {clash.a.time} AM
         overlaps {eventCompany(clash.b, applications).company} assessment{" "}
         {clash.b.time} AM.
@@ -82,7 +82,7 @@ export function ClashBanner() {
         </Link>
         <Link
           href={`/calendar/${clash.date}/compare`}
-          className="flex flex-1 items-center justify-center rounded-[12px] border border-orangeline bg-white py-[13px] text-[13.5px] font-bold text-orange-text"
+          className="flex flex-1 items-center justify-center rounded-[12px] border border-error/30 bg-white py-[13px] text-[13.5px] font-bold text-error"
         >
           Compare
         </Link>
